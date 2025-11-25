@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Florería Flor de Código</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!--HEADER-->
+    
+    <header>
+        <h1>Florería flor de código 🌸</h1>
+    </header>
+
+    <!-- Menú igual a index.html -->
+     <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#catalogo">Catálogo</a></li>
+            <li><a href="carrito.html" class="activo">Carrito</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+     </nav>
+
+     <!-- Contenido principal -->
+     <main class="contenedor-carrito">
+
+        <h2>🛒 Tu carrito</h2>
+
+        <!-- Tabla profesional -->
+         <table class="tabla-carrito">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+
+            <tbody id="lista-carrito">
+                 <!-- Aquí JavaScript renderiza los productos -->
+            </tbody>
+         </table>
+
+         <div class="total-carrito">
+                <h3>Total: <span id="total">$0</span></h3>
+                <button id="vaciar">Vaciar carrito</button>
+        </div>
+
+     </main>
+
+     <footer>
+        <p>© 2025 Flor de Código - Proyecto de aprendizaje</p>
+     </footer>
+
+     <script src="js/carrito.js"></script>
+</body>
+</html>

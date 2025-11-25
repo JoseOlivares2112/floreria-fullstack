@@ -66,3 +66,39 @@ button {
 button:hover {
     background:#8c1443;
 } 
+
+/*carrito lateral*/
+#carrito {
+    position: fixed;
+    right: 20px;
+    top: 100px;
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#carrito h2 {
+    margin-top: 0;
+}
+
+.lista-carrito { 
+    list-style: none;
+    padding: 0;
+}
+
+.lista-carrito li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+#vaciar {
+    width: 100%;
+    padding: 10px;
+    background: rgb(255, 128, 128);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+

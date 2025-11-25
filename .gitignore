@@ -1,0 +1,26 @@
+# Entorno virtual Python
+venv/
+**/venv/
+
+# Archivos de cache y temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de entorno
+.env
+.env*
+
+# Archivos de VSCode
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Node.js (si luego usamos node)
+node_modules/
+
+# Logs
+*.log
